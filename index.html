@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Orçamentos - Aranha Supermercados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Aranha Supermercados</h1>
+        <h3>Gerenciador de Orçamentos</h3>
+
+        <section id="cadastroProdutos">
+            <h2>Cadastro de Produtos</h2>
+            <div class="form-cadastro">
+                <input type="hidden" id="produtoId">
+                <input type="text" id="nomeProdutoCadastro" placeholder="Nome do Produto">
+                <input type="number" id="valorProdutoCadastro" placeholder="Valor Unitário" step="0.01">
+                <input type="number" id="quantidadeProdutoCadastro" placeholder="Quantidade na Caixa">
+                <button id="btnSalvarProduto">Salvar Produto</button>
+            </div>
+            <div class="filtro-container">
+                <input type="text" id="filtroProdutos" placeholder="Filtrar produtos por nome...">
+            </div>
+            <ul id="listaProdutosDisponiveis"></ul>
+        </section>
+
+        <section id="criarOrcamento">
+            <h2>Criar Orçamento</h2>
+            <div class="orcamento-header">
+                <p>Vendedor: <input type="text" id="nomeVendedor" value="Lincoln"></p>
+                <p>Número do Cliente: <input type="text" id="numeroCliente" placeholder="55999999999"></p>
+            </div>
+            <div class="orcamento-container">
+                <h3>Produtos no Orçamento</h3>
+                <ul id="listaOrcamento"></ul>
+                <p><strong>Total da Compra:</strong> <span id="totalGeral">R$ 0,00</span></p>
+            </div>
+            
+            <div class="botoes-orcamento">
+                <button id="btnSalvarOrcamento">Salvar Orçamento</button>
+                <button id="btnGerarWhatsApp">Enviar via WhatsApp</button>
+                <button id="btnBaixarArquivo">Baixar Orçamento</button>
+            </div>
+        </section>
+
+        <section id="historicoOrcamentos">
+            <h2>Histórico de Orçamentos</h2>
+            <div class="botoes-historico">
+                <button id="btnBaixarHistorico">Baixar Histórico de Vendas (Word)</button>
+            </div>
+            <ul id="listaHistorico"></ul>
+        </section>
+    </div>
+
+    <script src="https://unpkg.com/docxtemplater@3.37.5"></script>
+<script src="https://unpkg.com/pizzip@3.1.4/dist/pizzip.js"></script>
+<script src="https://unpkg.com/file-saver@2.0.5/dist/FileSaver.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+RELATÓRIO DE VENDAS - ARANHA SUPERMERCADOS
+
+Gerado em: {{dataRelatorio}}
+
+Histórico de Orçamentos:
+
+{#orcamentos}
+--------------------------------------------------
+Data: {{data}}
+Total do Orçamento: {{total}}
+Produtos:
+{#itens}
+- {{nome}} | Qtd de Fardos: {{quantidadeDeFardos}} | Total: {{totalFardos}}
+{/itens}
+{/orcamentos}
